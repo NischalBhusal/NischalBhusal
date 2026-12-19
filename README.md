@@ -66,8 +66,6 @@
 </td>
 </tr>
 
-<p align="center">
-<img src="https://raw.githubusercontent.com/NischalBhusal/github-stats-terminal-style/master/github_stats.svg">
 
 <tr>
 <td>
